@@ -10,26 +10,22 @@
 
 A dark-first, Bauhaus-inspired **AI trading journal** for futures, stocks, forex, and crypto traders. Audit every execution with grounded **Claude / OpenAI** session critiques, interactive **OHLC candlestick replay**, **Edge Score v2** radar analytics, a **Prop Firm Cash ROI ledger**, and **14 broker statement importers** — with zero monthly SaaS lock-in and zero third-party telemetry.
 
-[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annoris.github.io%2Ftrading--bauhaus--journal-35d074?style=for-the-badge&logo=githubpages&logoColor=090b0b&labelColor=090b0b)](https://annoris.github.io/trading-bauhaus-journal/)
+[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annorisfdez.github.io%2Ftrading--bauhaus--journal-35d074?style=for-the-badge&logo=githubpages&logoColor=090b0b&labelColor=090b0b)](https://annorisfdez.github.io/trading-bauhaus-journal/)
 <br/>
 
 [![AI Analyst](https://img.shields.io/badge/AI_Analyst-Claude_%26_OpenAI_BYOK-35d074?style=flat-square&logo=anthropic&logoColor=090b0b)](#ai-journal-analyst-claude--openai-byok)
-[![Next.js 15](https://img.shields.io/badge/Next.js-15_+_TypeScript-101313?style=flat-square&logo=nextdotjs&logoColor=f4f4f4)](#full-self-hosted-edition-solana-contribution-gated)
 [![SQLite](https://img.shields.io/badge/SQLite-Local--First_Privacy-101313?style=flat-square&logo=sqlite&logoColor=35d074)](#why-trading-bauhaus-vs-saas-trading-journals)
-[![GitHub Pages](https://github.com/annoris/trading-bauhaus-journal/actions/workflows/pages.yml/badge.svg)](https://github.com/annoris/trading-bauhaus-journal/actions/workflows/pages.yml)
-[![License: Contribution-Gated](https://img.shields.io/badge/Full_Source-Solana_Contribution_Gated-facc15?style=flat-square&logoColor=090b0b)](#full-self-hosted-edition-solana-contribution-gated)
-
-[**⚡ Launch Live Interactive Demo (No Login Required)**](https://annoris.github.io/trading-bauhaus-journal/) · [🤖 AI Trading Analyst](#ai-journal-analyst-claude--openai-byok) · [📸 Visual Walkthrough](#visual-walkthrough) · [📊 Comparison](#why-trading-bauhaus-vs-saas-trading-journals) · [🔒 Unlock Full Source (SOL)](#full-self-hosted-edition-solana-contribution-gated)
+[![GitHub Pages](https://github.com/annorisfdez/trading-bauhaus-journal/actions/workflows/pages.yml/badge.svg)](https://github.com/annorisfdez/trading-bauhaus-journal/actions/workflows/pages.yml)
 
 > **If Trading Bauhaus sharpens your execution review, give this repository a ⭐ Star on GitHub!**
 
 <br/>
 
-<a href="https://annoris.github.io/trading-bauhaus-journal/">
+<a href="https://annorisfdez.github.io/trading-bauhaus-journal/">
   <img src="./docs/linkedin-screenshots/trading-bauhaus-journal-showcase.gif" alt="Trading Bauhaus — Live Interactive AI Trading Journal Walkthrough" width="100%" />
 </a>
 
-<sub><strong>Live Interactive Showcase</strong> — Real-time walkthrough of the <a href="https://annoris.github.io/trading-bauhaus-journal/">Trading Bauhaus GitHub Pages demo</a>: AI Journal Analyst, Edge Score v2 Radar, Trades Explorer, OHLC Candlestick Replay, Monthly P&amp;L Calendar, Setups &amp; Mistakes, Daily Playbooks, and Prop Firm Cash ROI Ledger.</sub>
+<sub><strong>Live Interactive Showcase</strong> — Real-time walkthrough of the <a href="https://annorisfdez.github.io/trading-bauhaus-journal/">Trading Bauhaus GitHub Pages demo</a>: AI Journal Analyst, Edge Score v2 Radar, Trades Explorer, OHLC Candlestick Replay, Monthly P&amp;L Calendar, Setups &amp; Mistakes, Daily Playbooks, and Prop Firm Cash ROI Ledger.</sub>
 
 </div>
 
@@ -37,9 +33,8 @@ A dark-first, Bauhaus-inspired **AI trading journal** for futures, stocks, forex
 
 ## 🔒 Public Preview vs. Full Self-Hosted Edition
 
-> **Important Notice:** This public repository hosts the **interactive read-only web showcase (`site/`)** and visual documentation so you can test the entire UI live in your browser at **[annoris.github.io/trading-bauhaus-journal](https://annoris.github.io/trading-bauhaus-journal/)**.
+> **Important Notice:** This public repository hosts the **interactive read-only web showcase (`site/`)** and visual documentation so you can test the entire UI live in your browser at **[annorisfdez.github.io/trading-bauhaus-journal](https://annorisfdez.github.io/trading-bauhaus-journal/)**.
 >
-> The **complete self-hosted application** (`Next.js 15` + isolated `SQLite` databases + `14` statement importers + `22` read-only broker sync adapters + **Claude / OpenAI BYOK AI Analyst** + encrypted `.tbjbackup` CLI + `Docker Compose`) is hosted privately in **`annoris/trading-bauhaus-journal-pro`** and unlocked exclusively for verified **Solana (`SOL`) contributors** or commercial license holders. [Jump to Unlock Instructions ↓](#full-self-hosted-edition-solana-contribution-gated)
 
 ---
 
@@ -159,33 +154,6 @@ Every screenshot below was captured directly from the live rendered interface (`
 
 ---
 
-## Full Self-Hosted Edition (Solana Contribution-Gated)
-
-To prevent unauthorized redistribution while funding independent development, the full self-hosted source code (`annoris/trading-bauhaus-journal-pro`) is available exclusively to verified **Solana (`SOL`)** contributors and commercial license holders.
-
-<div align="center">
-
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=#" alt="Solana SOL Contribution QR Code" width="180" />
-
-**Official Solana (`SOL` / `USDC-SPL`) Wallet:**
-
-```text
-
-```
-
-[![View on Solscan](https://img.shields.io/badge/Verify_on-Solscan-35d074?style=flat-square)](#)
-[![Live License Tab](https://img.shields.io/badge/Open-Live_License_Tab-101313?style=flat-square)](https://annoris.github.io/trading-bauhaus-journal/#view=license)
-
-</div>
-
-### How to Unlock Private Repository Access (3 Steps)
-
-1. **Send your contribution via Solana (`SOL` or `USDC-SPL`)** to `` (Solana mainnet only).
-2. **Open a GitHub Issue** in this repository (or reach out to `@annoris`) including your **Solscan transaction signature/link** and your **GitHub username**.
-3. **Receive your private collaborator invite** to **`annoris/trading-bauhaus-journal-pro`** with full access to the Next.js 15 + SQLite + Docker + AI Analyst codebase and future updates.
-
----
-
 ## Disclaimer, Policies & License
 
 - **No Financial Advice:** Trading Bauhaus analyzes execution records you provide. Nothing computed or generated (including simulated demo briefings or AI critiques) is investment advice. All live demo figures use a fictional 51-trade NQ/MNQ dataset.
@@ -195,10 +163,10 @@ To prevent unauthorized redistribution while funding independent development, th
 
 ## More Projects by Annoris
 
-- [**Aetheris**](https://github.com/annoris/aetheris) — AI Agent & Automation Platform (77 specialized agents, 328 workflow skills, MCP & hooks dashboard for Claude Code, Cursor & Codex)
-- [**TabVento**](https://github.com/annoris/tabvento) — Modern browser tab & workspace organizer built for focus and speed
-- [**Aurelia**](https://github.com/annoris/aurelia) — Refined web experience and design showcase by Annoris
-- [**Solmora**](https://github.com/annoris/solmora) — Buildless HTML5, CSS3 & Vanilla JS Mediterranean editorial showcase
+- [**Aetheris**](https://github.com/annorisfdez/aetheris) — AI Agent & Automation Platform (77 specialized agents, 328 workflow skills, MCP & hooks dashboard for Claude Code, Cursor & Codex)
+- [**TabVento**](https://github.com/annorisfdez/tabvento) — Modern browser tab & workspace organizer built for focus and speed
+- [**Aurelia**](https://github.com/annorisfdez/aurelia) — Refined web experience and design showcase by Annoris
+- [**Solmora**](https://github.com/annorisfdez/solmora) — Buildless HTML5, CSS3 & Vanilla JS Mediterranean editorial showcase
 
 ---
 
@@ -209,22 +177,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| [**`lumenpitch`**](https://github.com/annoris/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| **`trading-bauhaus-journal`** *(You are here)* | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| [**`lumenpitch`**](https://github.com/annorisfdez/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| **`trading-bauhaus-journal`** *(You are here)* | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| [**`luma`**](https://github.com/annoris/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| [**`valtor`**](https://github.com/annoris/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| [**`solterra`**](https://github.com/annoris/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| [**`moxie`**](https://github.com/annoris/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| [**`kineta`**](https://github.com/annoris/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| [**`luma`**](https://github.com/annorisfdez/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| [**`valtor`**](https://github.com/annorisfdez/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| [**`solterra`**](https://github.com/annorisfdez/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| [**`moxie`**](https://github.com/annorisfdez/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| [**`kineta`**](https://github.com/annorisfdez/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
