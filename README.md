@@ -165,22 +165,22 @@ To prevent unauthorized redistribution while funding independent development, th
 
 <div align="center">
 
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=solana:3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" alt="Solana SOL Contribution QR Code" width="180" />
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=#" alt="Solana SOL Contribution QR Code" width="180" />
 
 **Official Solana (`SOL` / `USDC-SPL`) Wallet:**
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
-[![View on Solscan](https://img.shields.io/badge/Verify_on-Solscan-35d074?style=flat-square)](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
+[![View on Solscan](https://img.shields.io/badge/Verify_on-Solscan-35d074?style=flat-square)](#)
 [![Live License Tab](https://img.shields.io/badge/Open-Live_License_Tab-101313?style=flat-square)](https://annoris.github.io/trading-bauhaus-journal/#view=license)
 
 </div>
 
 ### How to Unlock Private Repository Access (3 Steps)
 
-1. **Send your contribution via Solana (`SOL` or `USDC-SPL`)** to `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm` (Solana mainnet only).
+1. **Send your contribution via Solana (`SOL` or `USDC-SPL`)** to `` (Solana mainnet only).
 2. **Open a GitHub Issue** in this repository (or reach out to `@annoris`) including your **Solscan transaction signature/link** and your **GitHub username**.
 3. **Receive your private collaborator invite** to **`annoris/trading-bauhaus-journal-pro`** with full access to the Next.js 15 + SQLite + Docker + AI Analyst codebase and future updates.
 

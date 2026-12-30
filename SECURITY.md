@@ -20,7 +20,7 @@ Security fixes target the latest release on `main` in [`annoris/trading-bauhaus-
 
 To prevent impersonation or payment spoofing, verify that any commercial licensing or community contribution is sent **only** to the official Solana (SOL / USDC-SPL) wallet:
 
-- **Official Solana Wallet:** `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`
-- **On-Chain Verification:** [View on Solscan](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
+- **Official Solana Wallet:** ``
+- **On-Chain Verification:** [View on Solscan](#)
 - **Licensing Terms:** [`LICENSE`](LICENSE) and [`docs/commercial-license.md`](docs/commercial-license.md)
 - **Community Standards:** [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md)

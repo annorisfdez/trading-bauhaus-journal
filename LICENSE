@@ -10,7 +10,7 @@ architecture, user interface design, analytics engines, and source code are
 proprietary to the owner.
 
 Official Contribution & Licensing Solana (SOL / SPL) Wallet:
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 
 1. GRANT & CONTRIBUTION / COMMERCIAL REQUIREMENT
 Trading Bauhaus is source-available and all rights are reserved exclusively to
@@ -18,7 +18,7 @@ its creator and owner. Any installation, self-hosted deployment, production use,
 copying, modification, or commercial utilization of Trading Bauhaus requires
 EITHER:
   (a) A verified contribution to the official project Solana wallet
-      (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`) in accordance with the
+      (``) in accordance with the
       published contribution guidelines in `docs/commercial-license.md`, OR
   (b) An executed written commercial license agreement with the owner.
 
