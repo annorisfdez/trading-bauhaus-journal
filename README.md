@@ -1,160 +1,155 @@
 <div align="center">
+  <img src="./.github/assets/banner.svg" alt="Trading Bauhaus — AI Trading Journal & Execution Terminal" width="100%" />
 
-<img src=".github/assets/banner.svg" alt="Trading Bauhaus — AI Trading Journal & Execution Terminal" width="100%" />
+  <h1>Trading Bauhaus — AI Trading Journal &amp; Execution Terminal</h1>
 
-<br/>
+  <p>
+    <strong>A dark-first, Bauhaus-inspired trading journal with Claude &amp; OpenAI BYOK session critiques, interactive OHLC candlestick replay, transparent Edge Score v2 radar analytics, a Prop Firm Cash ROI ledger, and local-first SQLite privacy.</strong>
+  </p>
 
-# Trading Bauhaus · AI Trading Journal
+  <p>
+    <a href="https://annorisfdez.github.io/trading-bauhaus-journal/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Ftrading--bauhaus--journal-35D074?style=for-the-badge&labelColor=090B0B" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/trading-bauhaus-journal">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Ftrading--bauhaus--journal-F2F4F3?style=for-the-badge&labelColor=090B0B" alt="GitHub Repository" />
+    </a>
+  </p>
 
-**Claude & OpenAI BYOK AI Trading Analyst · OHLC Candle Replay · Open Edge Score v2 · 22 Broker Syncs · Local-First SQLite**
-
-A dark-first, Bauhaus-inspired **AI trading journal** for futures, stocks, forex, and crypto traders. Audit every execution with grounded **Claude / OpenAI** session critiques, interactive **OHLC candlestick replay**, **Edge Score v2** radar analytics, a **Prop Firm Cash ROI ledger**, and **14 broker statement importers** — with zero monthly SaaS lock-in and zero third-party telemetry.
-
-[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annorisfdez.github.io%2Ftrading--bauhaus--journal-35d074?style=for-the-badge&logo=githubpages&logoColor=090b0b&labelColor=090b0b)](https://annorisfdez.github.io/trading-bauhaus-journal/)
-<br/>
-
-[![AI Analyst](https://img.shields.io/badge/AI_Analyst-Claude_%26_OpenAI_BYOK-35d074?style=flat-square&logo=anthropic&logoColor=090b0b)](#ai-journal-analyst-claude--openai-byok)
-[![SQLite](https://img.shields.io/badge/SQLite-Local--First_Privacy-101313?style=flat-square&logo=sqlite&logoColor=35d074)](#why-trading-bauhaus-vs-saas-trading-journals)
-[![GitHub Pages](https://github.com/annorisfdez/trading-bauhaus-journal/actions/workflows/pages.yml/badge.svg)](https://github.com/annorisfdez/trading-bauhaus-journal/actions/workflows/pages.yml)
-
-> **If Trading Bauhaus sharpens your execution review, give this repository a ⭐ Star on GitHub!**
-
-<br/>
-
-<a href="https://annorisfdez.github.io/trading-bauhaus-journal/">
-  <img src="./docs/linkedin-screenshots/trading-bauhaus-journal-showcase.gif" alt="Trading Bauhaus — Live Interactive AI Trading Journal Walkthrough" width="100%" />
-</a>
-
-<sub><strong>Live Interactive Showcase</strong> — Real-time walkthrough of the <a href="https://annorisfdez.github.io/trading-bauhaus-journal/">Trading Bauhaus GitHub Pages demo</a>: AI Journal Analyst, Edge Score v2 Radar, Trades Explorer, OHLC Candlestick Replay, Monthly P&amp;L Calendar, Setups &amp; Mistakes, Daily Playbooks, and Prop Firm Cash ROI Ledger.</sub>
-
+  <p>
+    <img src="https://img.shields.io/badge/AI%20Analyst-Claude%20%26%20OpenAI%20BYOK-35D074?style=for-the-badge&logo=anthropic&logoColor=090B0B" alt="Claude & OpenAI BYOK" />
+    <img src="https://img.shields.io/badge/Storage-Local--First%20SQLite-101313?style=for-the-badge&logo=sqlite&logoColor=35D074" alt="SQLite" />
+    <img src="https://img.shields.io/badge/Replay-OHLC%20Candlestick%20Engine-35D074?style=for-the-badge&labelColor=090B0B" alt="OHLC Candlestick Replay" />
+    <img src="https://img.shields.io/badge/Analytics-Edge%20Score%20v2-101313?style=for-the-badge&logoColor=35D074" alt="Edge Score v2" />
+    <img src="https://img.shields.io/badge/Brokers-22%20Syncs%20%2B%2014%20Importers-35D074?style=for-the-badge&labelColor=090B0B" alt="22 Broker Syncs" />
+  </p>
 </div>
 
 ---
 
-## 🔒 Public Preview vs. Full Self-Hosted Edition
-
-> **Important Notice:** This public repository hosts the **interactive read-only web showcase (`site/`)** and visual documentation so you can test the entire UI live in your browser at **[annorisfdez.github.io/trading-bauhaus-journal](https://annorisfdez.github.io/trading-bauhaus-journal/)**.
->
-
----
-
-## Why Trading Bauhaus vs. SaaS Trading Journals?
-
-| Capability | **Trading Bauhaus AI** | TradeZella / Tradervue | Spreadsheets |
-| :--- | :---: | :---: | :---: |
-| **Monthly SaaS Subscription** | **$0/mo** (One-time SOL access) | \$29 – \$49 / month forever | Free |
-| **AI Trading Analyst (Claude & OpenAI BYOK)** | **Built-in** (zero telemetry, your key) | Paid tier / cloud-hosted data | None |
-| **OHLC Candlestick Trade Replay** | **Built-in** (step, play, scrub, MAE/MFE) | Higher-tier add-on | None |
-| **Data Ownership & Privacy** | **100% Local SQLite + AES-256-GCM** | Vendor cloud servers | Local |
-| **Broker Sync & Statement Importers** | **22 Broker Syncs + 14 Importers** | Broker-dependent | Manual |
-| **Prop Firm True Cash ROI Ledger** | **Built-in** (fees, resets, payouts) | Limited / manual | Manual |
-| **Auditable Math (`Edge Score v2`)** | **Transparent 6-axis formula** | Proprietary black box | Custom |
+<div align="center">
+  <a href="https://annorisfdez.github.io/trading-bauhaus-journal/">
+    <img src="./docs/linkedin-screenshots/trading-bauhaus-journal-showcase.gif" alt="Trading Bauhaus live interactive AI trading journal walkthrough" width="100%" />
+  </a>
+  <br />
+  <sub><em>Interactive walkthrough — <a href="https://annorisfdez.github.io/trading-bauhaus-journal/">launch the live trading journal demo</a>.</em></sub>
+</div>
 
 ---
 
-## AI Journal Analyst (Claude & OpenAI BYOK)
+## What It Does
 
-Modern traders don't need another generic chatbot — they need **grounded, execution-level diagnostics** tied directly to real fills, setups, and rule compliance:
+**Trading Bauhaus** is a dark-first, Bauhaus-inspired **AI trading journal** built for futures, equities, forex, and crypto traders. Its public web demo (`site/`) showcases a complete fictional 51-trade NQ/MNQ execution workspace featuring grounded **Claude / OpenAI BYOK** session critiques, interactive **OHLC candlestick replay**, **Edge Score v2** radar analytics, a monthly **P&L calendar heatmap**, setup & mistake cost breakdowns, daily playbooks, and a **Prop Firm True Cash ROI ledger** — with zero external telemetry.
 
-- **Bring Your Own Key (Claude / OpenAI):** Connect your Anthropic (`ANTHROPIC_API_KEY`) or OpenAI (`OPENAI_API_KEY`) key directly inside your self-hosted instance. Requests go straight from your machine to your provider — **never** through third-party journal analytics servers.
-- **Grounded Over Active Filters:** Every AI session recap, trade critique, and Q&A prompt reads exact metrics from your currently filtered window (`7D`, `30D`, `90D`, `All`), symbol (`NQ`, `MNQ`, equities, crypto, FX), setup tag, and mistake tags.
-- **Actionable Execution Audits:** Instantly surface your highest-expectancy setup, exact dollar cost of `late entry` / `early exit` / `slipped stop` mistakes, trailing drawdown pressure, and playbook adherence rate.
+---
 
-```mermaid
-flowchart LR
-    BS["22 Broker Syncs"] --> EX["Normalized Executions (Deduped Fills)"]
-    IM["14 Statement Importers + CSV Mapper"] --> EX
-    EX --> RT["Round-Trip Engine (FIFO / LIFO / WAVG)"]
-    RT --> D["Dashboard & Monthly P&L Calendar"]
-    RT --> R["Reports & 6-Axis Edge Score v2"]
-    RT --> TR["OHLC Candlestick Replay + MAE/MFE"]
-    RT --> AI["Claude / OpenAI BYOK AI Analyst"]
-    PC["Prop Firm Fees & Payouts"] --> PF["True Cash ROI Ledger"]
+## What Problem It Solves
+
+Commercial SaaS trading journals lock historical trade reviews behind recurring subscriptions, store sensitive execution data on vendor clouds, and compute opaque performance scores. **Trading Bauhaus** solves this with a transparent 6-axis **Edge Score v2** formula, **Bring-Your-Own-Key** AI diagnostics that connect directly from your machine to Anthropic or OpenAI, and a local-first SQLite architecture that keeps full data ownership with the trader.
+
+---
+
+## Who It's For
+
+- **Active futures, stocks, forex, and crypto traders** who want execution-level review, candle replay, and honest mistake-cost accounting.
+- **Prop firm traders** tracking evaluation fees, reset costs, and real payouts separately from simulated account P&L.
+- **Fintech and frontend engineers** studying dense dark-mode data visualization, interactive SVG/canvas replay modals, and zero-dependency static showcase validation (`validate-pages.mjs`).
+
+---
+
+## Key Features
+
+- **AI Journal Analyst (Claude & OpenAI BYOK):** Grounded session recaps, trade critiques, and filter-aware Q&A chips reading exact metrics across `7D`, `30D`, `90D`, and `All` windows, symbols, setup tags, and mistake tags.
+- **Dashboard & Edge Score v2 Radar (`#view=dashboard`):** Five executive KPI cards including Trade Win % gauge, Avg Win / Loss bar, 6-axis **Edge Score v2** radar, equity curve, and one-click Privacy Mask (`$••••`).
+- **Trades Explorer (`#view=trades`):** Full-width search, setup & outcome filters, sortable execution ledger, mistake badges (`late entry`, `early exit`, `slipped stop`, `clean`), and one-click Replay triggers.
+- **OHLC Candlestick Trade Replay (`<dialog id="trade-modal">`):** Native dialog replay with `TGT`, `ENT`, and `STP` levels, `BUY`/`SELL` & `EXIT` markers, `Restart`/`Play`/`Step +1` controls, interactive scrubber, live bar-by-bar unrealized P&L, Est. MAE/MFE, and playbook checklist.
+- **Monthly P&L Calendar (`#view=calendar`):** 8-column `Sun–Sat + Weekly Total` heatmap with session insight cards and click-to-inspect daily reflections.
+- **Reports, Setups & Mistakes (`#view=reports`):** Seven statistical KPIs (`Net P&L`, `Expectancy`, `Profit Factor`, `Sharpe`, `SQN`, `Max Drawdown`, `Recovery Factor`), Cumulative & Daily P&L charts, duration-vs-P&L scatter plot, and quantified Mistake Impact drag cards.
+- **Daily Journal & Prop Firms Cash ROI (`#view=journal`):** Structured `Pre-Market Plan`, `Execution Review`, and `Lesson Carried Forward` entries paired with playbook adherence and independent Prop Firm cash ROI tracking.
+- **Full Self-Hosted Edition Capabilities:** Supports 22 read-only broker syncs, 14 statement importers + CSV mapper, FIFO/LIFO/WAVG round-trip matching, AES-256-GCM key storage, isolated per-user SQLite DBs, and encrypted `.tbjbackup` snapshots.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Live Public Showcase (`site/`)** | Semantic HTML5, CSS3 (Bauhaus Dark/Light tokens), Vanilla ES Modules |
+| **Charts & Replay Engine** | Custom OHLC Candlestick Replay Modal, Equity Curve, Heatmaps & Radar |
+| **AI Analyst Integration** | Anthropic Claude & OpenAI BYOK (direct local API calls, zero telemetry) |
+| **Data & Matching Engine** | Local-First SQLite, AES-256-GCM, TypeScript FIFO / LIFO / WAVG |
+| **Quality Assurance** | `node scripts/validate-pages.mjs` (links, anchors, syntax, screenshots) |
+| **Hosting** | GitHub Pages (`main` workflow deploying `site/`) |
+
+---
+
+## Live Demo
+
+Explore the live interactive showcase here: **[https://annorisfdez.github.io/trading-bauhaus-journal/](https://annorisfdez.github.io/trading-bauhaus-journal/)**
+
+**What to try:**
+1. Toggle the **Window (`7D` / `30D` / `90D` / `All`)**, **Symbol filters**, and **Privacy Mask (`$••••`)** on the Dashboard to see KPIs, Edge Score v2 radar, and AI Analyst briefings update live.
+2. Open **Trades Explorer** and click **Replay** on any execution to step bar-by-bar through the **OHLC Candlestick Replay** modal with live MAE/MFE and rule checklist.
+3. Inspect the **Monthly P&L Calendar**, **Reports & Mistakes**, and **Daily Journal / Prop Firms** views on desktop or mobile (`Light/Dark` toggle included).
+
+---
+
+## How to Install & Run Locally
+
+This public repository hosts the interactive read-only web showcase (`site/`) using a fictional 51-trade NQ/MNQ dataset, plus automated integrity verification in `scripts/validate-pages.mjs`.
+
+```bash
+git clone https://github.com/annorisfdez/trading-bauhaus-journal.git
+cd trading-bauhaus-journal
+npx serve site
+```
+
+Open `http://localhost:3000` in your browser to explore the terminal locally. To run the repository validation checks:
+
+```bash
+node scripts/validate-pages.mjs
 ```
 
 ---
 
-## Visual Walkthrough
+## Key Screenshots
 
-Every screenshot below was captured directly from the live rendered interface (`1440×900` desktop and `390×844` `@2x` mobile):
+### Desktop Terminal Views (`1440×900`)
 
-### 1. Dashboard Overview & AI Journal Analyst (`#view=dashboard`)
+| Dashboard & AI Analyst (`#view=dashboard`) | Trades Explorer (`#view=trades`) |
+| :---: | :---: |
+| <img src="./docs/screenshots/01-dashboard-overview.png" alt="Trading Bauhaus Dashboard Overview and AI Journal Analyst" width="420" /> | <img src="./docs/screenshots/02-trades-explorer.png" alt="Trading Bauhaus Trades Explorer" width="420" /> |
 
-<img src="docs/screenshots/01-dashboard-overview.png" alt="Trading Bauhaus interactive dashboard with AI Journal Analyst, filters, and 5 KPI cards including Edge Score v2 radar" width="100%" />
+| OHLC Candlestick Replay (`<dialog>`) | Monthly P&L Calendar (`#view=calendar`) |
+| :---: | :---: |
+| <img src="./docs/screenshots/03-trade-replay-modal.png" alt="Trading Bauhaus OHLC Candlestick Replay Modal" width="420" /> | <img src="./docs/screenshots/04-pnl-calendar.png" alt="Trading Bauhaus Monthly P&L Calendar" width="420" /> |
 
-- **On Screen:** Obsidian `#090b0b` Bauhaus terminal with Window (`7D`, `30D`, `90D`, `All`) and Symbol filters, **AI Journal Analyst** briefing cards + interactive prompt chips, 5 executive KPI cards (including the **Trade Win %** gauge, **Avg Win / Loss** bar, and 6-axis **Edge Score v2** radar), live equity curve, and one-click **Privacy Mask (`$••••`)**.
+| Reports & Quantitative Analytics (`#view=reports`) | Setups & Mistakes Breakdown (`#view=reports`) |
+| :---: | :---: |
+| <img src="./docs/screenshots/05-reports-analytics.png" alt="Trading Bauhaus Reports and Quantitative Analytics" width="420" /> | <img src="./docs/screenshots/06-setups-mistakes.png" alt="Trading Bauhaus Setups and Mistakes Breakdown" width="420" /> |
 
----
-
-### 2. Trades Explorer (`#view=trades`)
-
-<img src="docs/screenshots/02-trades-explorer.png" alt="Trading Bauhaus Trades Explorer with search, setup filter, outcome chips, and sortable execution table" width="100%" />
-
-- **On Screen:** Full-width search, setup & outcome filters, live matching KPIs (`Matching Trades`, `Net P&L`, `Win Rate`, `Avg Realized R`), sortable execution ledger with mistake tags (`late entry`, `early exit`, `slipped stop`, `clean`), and one-click **Replay** triggers.
-
----
-
-### 3. Trade Detail & OHLC Candlestick Replay (`<dialog id="trade-modal">`)
-
-<img src="docs/screenshots/03-trade-replay-modal.png" alt="Trading Bauhaus OHLC candlestick replay modal with TGT, ENT, and STP levels, scrubber, MAE/MFE, and playbook checklist" width="100%" />
-
-- **On Screen:** Native `<dialog>` OHLC candlestick replay with `TGT`, `ENT`, and `STP` reference lines, `BUY`/`SELL` & `EXIT` markers, `Restart` / `Play` / `Step +1` controls, interactive bar scrubber, live bar-by-bar unrealized P&L, Est. MAE/MFE, Capture Efficiency, and playbook rule checklist.
+| Daily Journal & Prop Firms (`#view=journal`) | Responsive Mobile Terminal (`390×844`) |
+| :---: | :---: |
+| <img src="./docs/screenshots/07-journal-prop-firms.png" alt="Trading Bauhaus Daily Journal and Prop Firms Ledger" width="420" /> | <img src="./docs/screenshots/08-mobile-dashboard.png" alt="Trading Bauhaus Mobile Dashboard" width="220" /> |
 
 ---
 
-### 4. Monthly P&L Calendar & Session Inspector (`#view=calendar`)
+## What I Learned Building It
 
-<img src="docs/screenshots/04-pnl-calendar.png" alt="Trading Bauhaus Monthly P&L Calendar heatmap with weekly totals and session insights" width="100%" />
-
-- **On Screen:** 8-column `Sun–Sat + Weekly Total` heatmap with monthly insight cards (`Month Net P&L`, `Trading Days`, `Win Rate`, `Best Session`, `Top Weekday`) and click-to-inspect daily trades & reflections.
-
----
-
-### 5. Reports & Quantitative Analytics (`#view=reports`)
-
-<img src="docs/screenshots/05-reports-analytics.png" alt="Trading Bauhaus Reports view with seven statistical KPIs, Cumulative Net P&L curve, and Daily Net P&L bars" width="100%" />
-
-- **On Screen:** Seven statistical KPI cards (`Net P&L`, `Expectancy`, `Profit Factor`, `Sharpe`, `SQN`, `Max Drawdown`, `Recovery Factor`), full-width Cumulative Net P&L curve, and zero-anchored Daily Net P&L bars.
+- **Designing high-density financial UIs with restraint:** Using an obsidian `#090b0b` Bauhaus grid, clear typographic hierarchy, and restrained emerald accents keeps dense statistical views calm and scannable.
+- **Interactive candlestick replay without heavy libraries:** Building the OHLC replay scrubber, reference lines (`TGT`, `ENT`, `STP`), and live unrealized P&L readout natively inside `<dialog>` keeps load times near-instant.
+- **Quantifying execution discipline:** Separating **Prop Firm cash fees/payouts** from simulated trade P&L and assigning exact dollar drag to mistake tags makes reviews immediately actionable.
+- **Automated static site validation:** Maintaining `scripts/validate-pages.mjs` catches duplicate IDs, broken anchors, syntax errors, missing screenshots, and dead README links before every deploy.
 
 ---
 
-### 6. Setups & Mistakes Breakdown (`#view=reports`)
+## Project Status & Future Improvements
 
-<img src="docs/screenshots/06-setups-mistakes.png" alt="Trading Bauhaus Setups and Mistakes breakdown table and quantified Mistake Impact cards" width="100%" />
+**Current status:** Live, responsive, and CI-validated on GitHub Pages using a fictional 51-trade NQ/MNQ dataset with Light/Dark themes and zero horizontal overflow on mobile. *Disclaimer: Trading Bauhaus analyzes execution records provided by the user; nothing displayed or generated constitutes financial advice.* See [`LICENSE`](./LICENSE) and [`SECURITY.md`](./SECURITY.md) for policy details.
 
-- **On Screen:** Setup Performance Breakdown table paired with quantified Mistake Impact cards showing exact dollar drag per mistake category, plus the **Trade Explorer** duration-vs-P&L scatter plot.
-
----
-
-### 7. Daily Journal, Discipline Playbook & Prop Firms (`#view=journal`)
-
-<img src="docs/screenshots/07-journal-prop-firms.png" alt="Trading Bauhaus Daily Journal with Pre-Market Plan, Execution Review, Lesson Carried Forward, and Playbook adherence" width="100%" />
-
-- **On Screen:** Chronological session journal (`Pre-Market Plan`, `Execution Review`, `Lesson Carried Forward`), live playbook rule adherence percentages, and an independent **Prop Firms Cash ROI Ledger** separating evaluation/reset fees from payouts.
-
----
-
-### 8. Responsive Mobile Terminal (`390×844 @2x`)
-
-<img src="docs/screenshots/08-mobile-dashboard.png" alt="Trading Bauhaus mobile dashboard at 390x844 with zero horizontal overflow" width="100%" />
-
-- **On Screen:** Sticky header with `Privacy`, `Light/Dark` theme toggle, accessible slide-over navigation drawer, horizontal workspace tabs, `44px` touch targets, and verified zero horizontal overflow.
-
----
-
-## Core Capabilities Included in the Private Full Edition (`trading-bauhaus-journal-pro`)
-
-| Module | What You Unlock |
-| :--- | :--- |
-| **Broker Sync (22 Providers)** | Read-only sync for Alpaca, Binance, Bybit, Coinbase, Kraken, OKX, Tradier, IBKR Flex, Hyperliquid, Questrade, Topstep, Trading212, Webull, Crypto.com, E\*TRADE, Public, Charles Schwab, TradeStation, tastytrade, Robinhood Crypto, Gemini, and KuCoin. |
-| **14 Statement Importers** | Auto-detects TradeZella, Tradervue, TradingView, MetaTrader 4/5, ThinkorSwim, IBKR (Activity + Flex), NinjaTrader, Tradovate, TopstepX, Webull, DAS Trader, plus custom CSV column mapper & execution deduplication. |
-| **Round-Trip Math Engine** | Pure TypeScript FIFO / LIFO / weighted-average matching, realized R multiples, drawdown curves, Sharpe/Sortino/SQN, and 6-axis **Edge Score v2**. |
-| **BYOK AI Reflection** | Native **Anthropic Claude** & **OpenAI** integration running server-side on your own machine with AES-256-GCM encrypted key storage. |
-| **Isolated Multi-User SQLite & Backups** | Separate SQLite database per user, 7-day one-time invite links, encrypted `.tbjbackup` snapshot/restore CLI, and ready-to-run `Docker Compose` + Caddy reverse-proxy templates. |
-
----
-
-## Disclaimer, Policies & License
-
-- **No Financial Advice:** Trading Bauhaus analyzes execution records you provide. Nothing computed or generated (including simulated demo briefings or AI critiques) is investment advice. All live demo figures use a fictional 51-trade NQ/MNQ dataset.
-- **Commercial & Contribution-Gated License:** Owned 100% by **Trading Bauhaus (Annoris)** under `LicenseRef-TradingBauhaus-Commercial-1.0`. Unauthorized redistribution, resale, or public SaaS hosting is strictly prohibited. See [`LICENSE`](LICENSE), [Commercial License Guide](docs/commercial-license.md), [`SECURITY.md`](SECURITY.md), and [Screenshot Suite Guide](docs/screenshots/README.md).
+**Planned improvements:**
+- Expanded keyboard shortcuts for stepping candle-by-candle inside the replay modal.
+- Additional anonymized multi-asset sample datasets (equities, FX, and crypto).
+- Side-by-side comparison mode for evaluating two setup playbooks across matching date windows.
+- CSV export previews directly from the filtered Trades Explorer view.
